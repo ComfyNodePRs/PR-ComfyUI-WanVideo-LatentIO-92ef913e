@@ -9,6 +9,7 @@ Repository = "https://github.com/heresyCoder/ComfyUI-WanVideo-LatentIO"
 #  Used by Comfy Registry https://comfyregistry.org
 
 [tool.comfy]
-PublisherId = "heresyCoder"
+PublisherId = "heresycoder"
 DisplayName = "ComfyUI-WanVideo-LatentIO"
+
 Icon = ""
