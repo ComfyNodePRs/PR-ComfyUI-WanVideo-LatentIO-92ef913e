@@ -1,0 +1,14 @@
+[project]
+name = "ComfyUI-WanVideo-LatentIO"
+description = "Save and load Wan video latents"
+version = "1.0.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/heresyCoder/ComfyUI-WanVideo-LatentIO"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "heresyCoder"
+DisplayName = "ComfyUI-WanVideo-LatentIO"
+Icon = ""
